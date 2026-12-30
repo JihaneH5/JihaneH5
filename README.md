@@ -30,4 +30,4 @@ This profile gathers my projects in machine learning, deep learning, NLP and emb
 ## Contact
 
 - GitHub: [JihaneH5](https://github.com/JihaneH5)
-- Email: jihanehamouchi5@gmail.com
+- Email: jihanehamouchi@gmail.com
