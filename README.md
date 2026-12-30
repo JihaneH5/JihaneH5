@@ -4,14 +4,6 @@ Master's student in Artificial Intelligence at the Faculty of Sciences Semlalia,
 
 This profile gathers my projects in machine learning, deep learning, NLP and embedded AI.
 
-## Skills
-
-- Languages: Python, Prolog, SQL
-- Machine learning: scikit-learn, XGBoost, pandas, NumPy
-- Deep learning: TensorFlow / Keras (CNN, LSTM, BiLSTM)
-- NLP: spaCy
-- Applications: Flask, HTTP API, Git
-
 ## Projects
 
 - [smart-irrigation](https://github.com/JihaneH5/smart-irrigation) — Smart irrigation with CNN-BiLSTM and Random Forest, plus a Flask control app (with Doaa Haji).
